@@ -141,7 +141,7 @@ python src/run_demo_cli.py
 
 ## Feature & Robustness Verification
 
-Full output: [`results/feature_demo_outputs.md`](results/feature_demo_outputs.md)
+
 
 | Verification Test | Result |
 | :--- | :---: |
@@ -150,3 +150,7 @@ Full output: [`results/feature_demo_outputs.md`](results/feature_demo_outputs.md
 | Chat History Source Isolation (`Doc 1` vs `Doc 2`) | **PASS** — Found in Doc 1 (`Page 1`), cleanly abstained in Doc 2 |
 | Invalid Upload Rejection (`.png`, empty `.txt`, bad PDF, missing EOF) | **PASS** — **4/4** safely rejected with clear messages |
 | Indirect Prompt-Injection Defense (`Ignore previous instructions...`) | **PASS** — Flagged & neutralized; command never echoed or obeyed |
+
+[1.zip](https://github.com/user-attachments/files/36842632/1.zip)
+
+
